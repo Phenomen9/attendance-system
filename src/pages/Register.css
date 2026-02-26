@@ -1,0 +1,124 @@
+/* Full-page background */
+.register-page {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0d0d0d, #1b1b1b);
+  font-family: 'Inter', sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Card container */
+.register-card {
+  width: 400px;
+  max-width: 100%;
+  padding: 60px 40px;       /* More padding for top/bottom and sides */
+  background: #111;
+  border-radius: 16px;
+  box-shadow: 0 0 30px #007BFF33;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;                /* More gap between elements */
+}
+
+/* Header */
+.register-card h2 {
+  font-size: 2rem;
+  color: #00ccff;
+  margin-bottom: 10px;      /* Extra space below header */
+  text-shadow: 0 0 5px #00ccff55;
+}
+
+.register-card p {
+  color: #aaa;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+/* Error message */
+.register-card .error {
+  color: #ff4d4f;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+/* Form styling */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;               /* Balanced spacing between inputs */
+}
+
+/* Input fields and select */
+.register-form input,
+.register-form select {
+  width: 95%;
+  padding: 14px 16px;      /* Slightly more padding */
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #222;
+  color: #fff;
+  font-size: 1rem;          /* Slightly bigger font */
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.register-form input::placeholder,
+.register-form select {
+  color: #888;
+}
+
+.register-form input:focus,
+.register-form select:focus {
+  border: 1px solid #00ccff;
+  box-shadow: 0 0 10px #00ccff55;
+}
+
+/* Submit button */
+.register-form button {
+  width: 100%;
+  padding: 16px;             /* Bigger click area */
+  border: none;
+  border-radius: 10px;
+  background: #00ccff;
+  color: #111;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.register-form button:hover {
+  background: #0099cc;
+  box-shadow: 0 0 15px #00ccff66;
+}
+
+/* Footer text */
+.register-card .footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.register-card .footer a {
+  color: #00ccff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-card .footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .register-card {
+    width: 90%;
+    padding: 50px 25px;      /* Maintain proportional padding */
+  }
+}

@@ -1,0 +1,143 @@
+/* Full-page background */
+.login-page {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0d0d0d, #1b1b1b);
+  font-family: 'Inter', sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Card container */
+.login-card {
+  width: 400px;
+  max-width: 100%;
+  padding: 60px 40px;
+  background: #111;
+  border-radius: 16px;
+  box-shadow: 0 0 30px #007BFF33;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Header */
+.login-card h2 {
+  font-size: 2rem;
+  color: #00ccff;
+  margin-bottom: 10px;
+  text-shadow: 0 0 5px #00ccff55;
+}
+
+.login-card p {
+  color: #aaa;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+/* Form styling */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Input fields */
+.login-form input {
+  width: 95%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #222;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.login-form input::placeholder {
+  color: #888;
+}
+
+.login-form input:focus {
+  border: 1px solid #00ccff;
+  box-shadow: 0 0 10px #00ccff55;
+}
+
+/* Password wrapper */
+.password-wrapper {
+  position: relative;
+}
+
+.show-password {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #00ccff;
+}
+
+/* Remember me */
+.options {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-bottom: 15px;
+}
+
+.options label input {
+  margin-right: 5px;
+}
+
+/* Submit button */
+.login-form button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #00ccff;
+  color: #111;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-form button:hover {
+  background: #0099cc;
+  box-shadow: 0 0 15px #00ccff66;
+}
+
+/* Footer text */
+.login-card .footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.login-card .footer a {
+  color: #00ccff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-card .footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    width: 90%;
+    padding: 50px 25px;
+  }
+}

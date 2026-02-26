@@ -1,0 +1,139 @@
+/* Full-page background */
+.admin-page {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #0d0d0d, #1b1b1b);
+  font-family: 'Inter', sans-serif;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+/* Card container */
+.admin-card {
+  width: 700px;
+  max-width: 100%;
+  padding: 40px 30px;
+  background: #111;
+  border-radius: 16px;
+  box-shadow: 0 0 30px #007BFF33;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Header */
+.admin-card h2 {
+  font-size: 2rem;
+  color: #00ccff;
+  margin-bottom: 10px;
+  text-align: center;
+  text-shadow: 0 0 5px #00ccff55;
+}
+
+/* Date Picker */
+.date-picker {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.date-picker label {
+  color: #aaa;
+  font-weight: 500;
+  margin-right: 10px;
+}
+
+.date-picker input[type="date"] {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #222;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.date-picker input[type="date"]:focus {
+  border: 1px solid #00ccff;
+  box-shadow: 0 0 10px #00ccff55;
+}
+
+/* Table styling */
+.admin-card table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-card table th,
+.admin-card table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #333;
+}
+
+.admin-card table th {
+  color: #00ccff;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.admin-card table td {
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+/* Highlight late or absent users */
+.late {
+  color: #ff4d4f;
+  font-weight: 500;
+}
+
+.absent {
+  color: #ff9900;
+  font-weight: 500;
+}
+
+/* Footer / actions */
+.admin-card .footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.admin-card .footer button {
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #00ccff;
+  color: #111;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.admin-card .footer button:hover {
+  background: #0099cc;
+  box-shadow: 0 0 15px #00ccff66;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .admin-card {
+    width: 95%;
+    padding: 35px 20px;
+  }
+
+  .admin-card table th,
+  .admin-card table td {
+    padding: 10px 5px;
+    font-size: 0.9rem;
+  }
+
+  .date-picker input[type="date"] {
+    width: 100%;
+  }
+}

@@ -1,0 +1,183 @@
+/* Full-page background */
+.dashboard-page {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;   /* changed */
+  align-items: center;
+  background: linear-gradient(135deg, #0d0d0d, #1b1b1b);
+  font-family: 'Inter', sans-serif;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== PORTAL HEADER ===== */
+.portal-header {
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  background: #000;
+  border-bottom: 2px solid #00ccff;
+  box-shadow: 0 0 15px #00ccff33;
+}
+
+.portal-header h1 {
+  color: #00ccff;
+  font-size: 1.8rem;
+  text-shadow: 0 0 8px #00ccff88;
+  margin: 0;
+}
+
+/* Card container */
+.dashboard-card {
+  width: 450px;
+  max-width: 100%;
+  padding: 50px 35px;
+  background: #111;
+  border-radius: 16px;
+  box-shadow: 0 0 30px #007BFF33;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 40px; /* space below header */
+}
+
+/* Welcome Header */
+.dashboard-card h2 {
+  font-size: 2rem;
+  color: #00ccff;
+  text-shadow: 0 0 5px #00ccff55;
+}
+
+/* Sign in/out buttons */
+.sign-buttons-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.sign-buttons-container button {
+  flex: 1;
+  padding: 14px 0;
+  border-radius: 10px;
+  border: 1px solid #00ccff;
+  background: transparent;
+  color: #00ccff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sign-buttons-container button:hover {
+  background: #00ccff;
+  color: #111;
+  box-shadow: 0 0 12px #00ccff, 0 0 22px #00ccff66;
+}
+
+/* ===== QR SECTION ===== */
+.qr-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.qr-section button {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #00ccff;
+  background: transparent;
+  color: #00ccff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.qr-section button:hover {
+  background: #00ccff;
+  color: #111;
+  box-shadow: 0 0 12px #00ccff;
+}
+
+.scanner-box {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px #00ccff33;
+}
+
+.scan-result {
+  color: #00ff99;
+  font-weight: 500;
+  text-shadow: 0 0 6px #00ff9955;
+}
+
+/* Past records */
+.past-records h3 {
+  font-size: 1.5rem;
+  color: #00ccff;
+  text-shadow: 0 0 4px #00ccff55;
+  margin-bottom: 15px;
+}
+
+.past-records table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  background: #222;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.past-records th,
+.past-records td {
+  padding: 12px;
+  color: #fff;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.past-records th {
+  border-bottom: 2px solid #00ccff;
+  color: #00ccff;
+}
+
+.past-records tr:hover {
+  background: #007BFF11;
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+
+/* Logout button */
+.logout-btn {
+  width: 100%;
+  padding: 14px 0;
+  border: 1px solid #00ccff;
+  border-radius: 10px;
+  background: transparent;
+  color: #00ccff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #00ccff;
+  color: #111;
+  box-shadow: 0 0 12px #00ccff, 0 0 22px #00ccff66;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .dashboard-card {
+    width: 90%;
+    padding: 40px 20px;
+  }
+
+  .sign-buttons-container {
+    flex-direction: column;
+  }
+
+  .sign-buttons-container button {
+    width: 100%;
+  }
+}
